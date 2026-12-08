@@ -146,6 +146,18 @@ object SharedAppActions {
     const val MAP_TYPE_CHANGED = "map_type_changed"
     const val THEME_CHANGED = "theme_changed"
     const val RETRY_CREW = "retry_crew"
+    /** The host opens the page in an in-app browser (SFSafariViewController on iOS). */
+    const val OPEN_PRIVACY_POLICY = "open_privacy_policy"
+    const val OPEN_TERMS_OF_USE = "open_terms_of_use"
+}
+
+/**
+ * The legal pages live on restartapps.com (the restartapps.com repo, `src/components/IssTracker*.astro`), so their
+ * wording can change without an app release.
+ */
+object SharedHostedPages {
+    const val PRIVACY_POLICY = "https://restartapps.com/apps/iss-tracker/privacy/"
+    const val TERMS_OF_USE = "https://restartapps.com/apps/iss-tracker/terms/"
 }
 
 @Composable
@@ -306,11 +318,8 @@ fun SharedAppRoot(
                     onContactSupport = { onAction(SharedAppActions.CONTACT_SUPPORT, versionText) },
                     onRateApp = { onAction(SharedAppActions.RATE_APP, null) },
                     onShareApp = { onAction(SharedAppActions.SHARE_APP, null) },
-                    onPrivacyPolicy = null,
-                    onTermsOfUse = null,
-                    onLegalPageViewed = { page ->
-                        onAction(SharedAppActions.SCREEN_VIEW, page)
-                    }
+                    onPrivacyPolicy = { onAction(SharedAppActions.OPEN_PRIVACY_POLICY, SharedHostedPages.PRIVACY_POLICY) },
+                    onTermsOfUse = { onAction(SharedAppActions.OPEN_TERMS_OF_USE, SharedHostedPages.TERMS_OF_USE) }
                 )
                 SharedTab.SETTINGS -> SharedFullSettingsScreen(
                     settings = state.settings,

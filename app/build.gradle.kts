@@ -174,6 +174,9 @@ dependencies {
     // The native ad layout (res/layout/native_ad_layout.xml) is a ConstraintLayout.
     implementation("androidx.constraintlayout:constraintlayout:2.1.0")
 
+    // Legal pages open in a Custom Tab
+    implementation("androidx.browser:browser:1.9.0")
+
     // Navigation
     implementation("androidx.navigation:navigation-compose:2.9.8")
 

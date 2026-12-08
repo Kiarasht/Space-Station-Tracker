@@ -4,6 +4,7 @@ import EventKitUI
 import Foundation
 import ISSTrackerShared
 import MapKit
+import SafariServices
 import StoreKit
 import SwiftUI
 import UIKit
@@ -279,6 +280,10 @@ final class AppModel: NSObject, ObservableObject, @preconcurrency CLLocationMana
         case "open_url":
             guard let parameter, let url = URL(string: parameter) else { return }
             UIApplication.shared.open(url)
+        case "open_privacy_policy", "open_terms_of_use":
+            // Hosted on restartapps.com and shown over the app, like the owner's other apps.
+            guard let parameter, let url = URL(string: parameter) else { return }
+            Self.topViewController()?.present(SFSafariViewController(url: url), animated: true)
         case "request_location":
             requestLocation()
         case "meaningful_interaction":
@@ -553,7 +558,7 @@ final class AppModel: NSObject, ObservableObject, @preconcurrency CLLocationMana
     private func contactSupport(versionText: String?) {
         var components = URLComponents()
         components.scheme = "mailto"
-        components.path = "restartapplication@gmail.com"
+        components.path = "support@restartapps.com"
         components.queryItems = [
             URLQueryItem(name: "subject", value: "ISS Tracker support"),
             URLQueryItem(

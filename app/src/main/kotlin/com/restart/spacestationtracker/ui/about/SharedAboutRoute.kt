@@ -4,6 +4,7 @@ import android.content.ActivityNotFoundException
 import android.content.Context
 import android.content.Intent
 import android.widget.Toast
+import androidx.browser.customtabs.CustomTabsIntent
 import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.platform.LocalContext
@@ -13,12 +14,12 @@ import com.restart.spacestationtracker.BuildConfig
 import com.restart.spacestationtracker.R
 import com.restart.spacestationtracker.analytics.AppAnalytics
 import com.restart.spacestationtracker.shared.ui.SharedAboutScreen
+import com.restart.spacestationtracker.shared.ui.SharedHostedPages
 import com.restart.spacestationtracker.util.AppRatingManager
 
 @Composable
 fun SharedAboutRoute(
-    contentPadding: PaddingValues,
-    onNavigateToLegal: (titleResId: Int, contentResId: Int) -> Unit
+    contentPadding: PaddingValues
 ) {
     val context = LocalContext.current
     val versionText = stringResource(
@@ -43,13 +44,24 @@ fun SharedAboutRoute(
         },
         onPrivacyPolicy = {
             AppAnalytics.trackInteraction("open_privacy_policy", "about")
-            onNavigateToLegal(R.string.privacy_policy, R.string.privacy_policy_content)
+            openHostedPage(context, SharedHostedPages.PRIVACY_POLICY)
         },
         onTermsOfUse = {
             AppAnalytics.trackInteraction("open_terms_of_use", "about")
-            onNavigateToLegal(R.string.terms_of_use, R.string.terms_of_use_content)
+            openHostedPage(context, SharedHostedPages.TERMS_OF_USE)
         }
     )
+}
+
+/** Opens a page on restartapps.com in a Custom Tab, or any browser if none supports Custom Tabs. */
+private fun openHostedPage(context: Context, url: String) {
+    val uri = url.toUri()
+    val tab = CustomTabsIntent.Builder().setShowTitle(true).build()
+    try {
+        tab.launchUrl(context, uri)
+    } catch (_: ActivityNotFoundException) {
+        runCatching { context.startActivity(Intent(Intent.ACTION_VIEW, uri)) }
+    }
 }
 
 private fun contactSupport(context: Context, versionText: String) {

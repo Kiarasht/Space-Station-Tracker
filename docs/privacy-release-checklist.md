@@ -9,7 +9,7 @@ Code can provide safe defaults, but store-console declarations and consent messa
 - Test UMP in EEA and non-EEA debug geographies.
 - Confirm banners request immediately after consent and app-open ads do not show before foreground open five.
 - Verify the in-app privacy policy matches enabled SDKs and data providers.
-- Run `python3 tools/sync_legal_content.py` to check that the Android legal resources match the shared/iOS text. After changing the shared text, run it with `--write`, and with `--website ../restartapps.com` to regenerate the website's ISS Tracker pages.
+- The Privacy Policy and Terms of Use live only on restartapps.com (`src/components/IssTrackerPrivacy.astro` and `IssTrackerTerms.astro` in the restartapps.com repo). The app opens them in an in-app browser, so editing and deploying the website updates every installed version; no app release is needed.
 - Keep the public policy at `https://restartapps.com/apps/iss-tracker/privacy` (the restartapps.com repository) in step with the in-app text, and use that URL in both store listings. The old `https://kiarasht.github.io/iss_tracker_privacy.html` page is dated July 16, 2022 and should no longer be linked.
 - Verify and record the actual Google Analytics retention setting and support-email retention practice. The app repository cannot determine console settings; do not claim that uninstalling the app deletes historical provider records.
 - Decide how to obtain, store, withdraw, and apply Analytics/Crashlytics consent where required. Both currently initialize independently of UMP/ATT and there is no in-app telemetry switch; updating policy wording does not change collection behavior.
