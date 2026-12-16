@@ -1,18 +1,14 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-16T09:45:40.510Z",
-  "updatedAtMillis": 1797414340510,
-  "lastSuccessAtMillis": 1797414340510,
-  "lastFullSearchAtMillis": 1797414340510,
+  "updatedAt": "2026-12-16T19:40:19.775Z",
+  "updatedAtMillis": 1797450019775,
+  "lastSuccessAtMillis": 1797450019775,
+  "lastFullSearchAtMillis": 1797450019775,
   "source": "github-actions",
   "streams": [
     {
       "videoId": "1NnJYU17ulc",
       "title": "Live High-Definition Views from the International Space Station (Official NASA Stream)"
-    },
-    {
-      "videoId": "zY-ep8L9KGQ",
-      "title": "Live Video from the International Space Station (Official NASA Stream)"
     }
   ],
   "upcoming": [],
