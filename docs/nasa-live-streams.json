@@ -1,9 +1,9 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-21T07:22:25.221Z",
-  "updatedAtMillis": 1797837745221,
-  "lastSuccessAtMillis": 1797837745221,
-  "lastFullSearchAtMillis": 1797837745221,
+  "updatedAt": "2026-12-21T17:07:12.839Z",
+  "updatedAtMillis": 1797872832839,
+  "lastSuccessAtMillis": 1797872832839,
+  "lastFullSearchAtMillis": 1797872832839,
   "source": "github-actions",
   "streams": [
     {
@@ -15,17 +15,6 @@
       "title": "Live Video from the International Space Station (Official NASA Stream)"
     }
   ],
-  "upcoming": [
-    {
-      "videoId": "R19FrlmQu7I",
-      "title": "NASA’s SpaceX Crew-13 Dragon Spacecraft Port Relocation",
-      "scheduledStartMillis": 1797850800000
-    },
-    {
-      "videoId": "CkgYbtpew7E",
-      "title": "Moon Base Update: December 2026 (Dec. 21, 2026)",
-      "scheduledStartMillis": 1797867000000
-    }
-  ],
+  "upcoming": [],
   "error": null
 }
