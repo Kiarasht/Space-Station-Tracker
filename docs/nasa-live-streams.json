@@ -1,9 +1,9 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-23T10:45:30.147Z",
-  "updatedAtMillis": 1798022730147,
-  "lastSuccessAtMillis": 1798022730147,
-  "lastFullSearchAtMillis": 1798022730147,
+  "updatedAt": "2026-12-23T17:37:01.717Z",
+  "updatedAtMillis": 1798047421717,
+  "lastSuccessAtMillis": 1798047421717,
+  "lastFullSearchAtMillis": 1798047421717,
   "source": "github-actions",
   "streams": [
     {
@@ -15,6 +15,12 @@
       "title": "Live Video from the International Space Station (Official NASA Stream)"
     }
   ],
-  "upcoming": [],
+  "upcoming": [
+    {
+      "videoId": "PhI1EBqEcmc",
+      "title": "NASA's Artemis III Short Stack Live Views from Kennedy Space Center",
+      "scheduledStartMillis": 1798455600000
+    }
+  ],
   "error": null
 }
