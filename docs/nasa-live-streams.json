@@ -1,15 +1,11 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-27T15:42:35.136Z",
-  "updatedAtMillis": 1798386155136,
-  "lastSuccessAtMillis": 1798386155136,
-  "lastFullSearchAtMillis": 1798386155136,
+  "updatedAt": "2026-12-27T20:08:28.198Z",
+  "updatedAtMillis": 1798402108198,
+  "lastSuccessAtMillis": 1798402108198,
+  "lastFullSearchAtMillis": 1798402108198,
   "source": "github-actions",
   "streams": [
-    {
-      "videoId": "HTJjdMPllkQ",
-      "title": "U.S. Spacewalk 103"
-    },
     {
       "videoId": "1NnJYU17ulc",
       "title": "Live High-Definition Views from the International Space Station (Official NASA Stream)"
