@@ -1,18 +1,14 @@
 {
   "status": "ok",
-  "updatedAt": "2026-12-29T15:58:44.534Z",
-  "updatedAtMillis": 1798559924534,
-  "lastSuccessAtMillis": 1798559924534,
-  "lastFullSearchAtMillis": 1798559924534,
+  "updatedAt": "2026-12-29T22:07:22.398Z",
+  "updatedAtMillis": 1798582042398,
+  "lastSuccessAtMillis": 1798582042398,
+  "lastFullSearchAtMillis": 1798582042398,
   "source": "github-actions",
   "streams": [
     {
       "videoId": "PhI1EBqEcmc",
       "title": "NASA's Artemis III Short Stack Live Views from Kennedy Space Center"
-    },
-    {
-      "videoId": "3af5fzL9pCg",
-      "title": "U.S. Spacewalk 104"
     },
     {
       "videoId": "1NnJYU17ulc",
